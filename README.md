@@ -1,4 +1,4 @@
-# Student-Management-System# Student Course Management System (SQL)
+# Student Course Management System (SQL)
 
 ## Project Overview
 This project focuses on designing and managing a Student Course Management database using SQL.
